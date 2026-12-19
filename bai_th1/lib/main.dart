@@ -19,7 +19,7 @@ class ProfileCardPage extends StatelessWidget {
 
   final String fullName = 'Dương Ngọc Băng';
   final String studentId = 'MSSV: 0024416885';
-  final String studentClass = 'Lớp: ĐHCNTT24A-IT'; // đổi theo lớp thực tế của bạn nếu khác
+  final String studentClass = 'Lớp: ĐHCNTT24A-IT';
   final String studentMajor = 'Khoa: Công nghệ và kỹ thuật';
   final String schoolName = 'Trường Đại học Đồng Tháp';
   final String avatarAsset = 'assets/images/avatar.png';
