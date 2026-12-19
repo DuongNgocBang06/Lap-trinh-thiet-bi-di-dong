@@ -1,9 +1,9 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:baith1/main.dart';
+import 'package:baith1/main.dart'; // đổi 'baith1' đúng tên `name:` trong pubspec.yaml nếu khác
 
 void main() {
-  testWidgets('Profile card renders', (WidgetTester tester) async {
+  testWidgets('ProfileCardPage renders', (WidgetTester tester) async {
     await tester.pumpWidget(const MyApp());
-    expect(find.text('Hồ sơ cá nhân'), findsOneWidget);
+    expect(find.byType(ProfileCardPage), findsOneWidget);
   });
 }
